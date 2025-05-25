@@ -11,7 +11,6 @@ NotiMemo는 알림창 고정 메모장 앱입니다.
 - 메모 작성, 수정, 삭제 기능
 - 알림 클릭 시 앱 이동
 - 최신 Android API 대응 
-- One UI 스타일 
 
 ## 개발 환경
 - Android Studio 
